@@ -4,7 +4,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>GreatFrontEnd Projects</title>
+    <title>Tooltip Component | GreatFrontEnd Projects</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -16,7 +16,7 @@
     <!-- Tailwind CDN allows you to use Tailwind classes immediately in your HTML without any installation steps. 
       If you're not using Tailwind, you may delete the <script> -->
     <!-- Get started on Tailwind: https://tailwindcss.com/docs/installation/play-cdn -->
-    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 
     <link rel="icon" href="img/favicon.ico" sizes="any" />
     <style>
@@ -25,9 +25,103 @@
   </head>
   <body>
     <!-- Add your site or application content here -->
-    <h1 class="text-5xl text-center font-semibold pt-20">
+    <!-- <h1 class="text-5xl text-center font-semibold pt-20">
       Hello world! Write your content here.
-    </h1>
+    </h1> -->
+
+    <div class="h-screen flex flex-col">
+      <div class="h-full grid grid-cols-4 gap-4 p-4 md:grid-cols-6 md:gap-8 md:p-8 min-[1440px]:grid-cols-12!">
+        <div class="col-span-full flex flex-col justify-center items-center gap-4">
+          <!-- Uncomment this to test the actual tooltip implementation -->
+          <div
+            class="tooltip-trigger relative"
+            data-tooltip="This is a tooltip"
+            data-position="none"
+          >
+            <button class="border border-neutral-500 rounded-lg px-3 py-2 cursor-pointer">
+              None
+            </button>
+          </div>
+          <div
+            class="tooltip-trigger relative"
+            data-tooltip="This is a top-start tooltip"
+            data-position="top-start"
+          >
+            <button class="border border-neutral-500 rounded-lg px-3 py-2 cursor-pointer">
+              Top start
+            </button>
+          </div>
+          <div
+            class="tooltip-trigger relative"
+            data-tooltip="This is a top-center tooltip"
+            data-position="top-center"
+          >
+            <button class="border border-neutral-500 rounded-lg px-3 py-2 cursor-pointer">
+              Top center
+            </button>
+          </div>
+          <div
+            class="tooltip-trigger relative"
+            data-tooltip="This is a top-end tooltip"
+            data-position="top-end"
+          >
+            <button class="border border-neutral-500 rounded-lg px-3 py-2 cursor-pointer">
+              Top end
+            </button>
+          </div>
+          <div
+            class="tooltip-trigger relative"
+            data-tooltip="This is a left tooltip"
+            data-position="left"
+            >
+            <button class="border border-neutral-500 rounded-lg px-3 py-2 cursor-pointer">
+              Left
+            </button>
+          </div>
+          <div
+            class="tooltip-trigger relative"
+            data-tooltip="This is a right tooltip"
+            data-position="right"
+            >
+            <button class="border border-neutral-500 rounded-lg px-3 py-2 cursor-pointer">
+              Right
+            </button>
+          </div>
+          <div
+            class="tooltip-trigger relative"
+            data-tooltip="This is a bottom-start tooltip"
+            data-position="bottom-start"
+          >
+            <button class="border border-neutral-500 rounded-lg px-3 py-2 cursor-pointer">
+              Bottom start
+            </button>
+          </div>
+          <div
+            class="tooltip-trigger relative"
+            data-tooltip="This is a bottom-center tooltip"
+            data-position="bottom-center"
+          >
+            <button class="border border-neutral-500 rounded-lg px-3 py-2 cursor-pointer">
+              Bottom center
+            </button>
+          </div>
+          <div
+            class="tooltip-trigger relative"
+            data-tooltip="This is a bottom-end tooltip"
+            data-position="bottom-end"
+          >
+            <button class="border border-neutral-500 rounded-lg px-3 py-2 cursor-pointer">
+              Bottom end
+            </button>
+          </div>
+
+          <!-- This is just for comparison purpose -->
+          <div class="tooltip-trigger relative mt-9">
+            <span class="absolute bottom-full left-1/2 -translate-x-1/2 z-1000 px-3 py-2 rounded-lg bg-neutral-950 text-white text-xs font-medium opacity-100 pointer-events-none whitespace-nowrap transition-opacity duration-300 before:content-[''] before:absolute before:top-full before:left-1/2 before:-translate-x-1/2 before:mb-1.5 before:border-x-8 before:border-y-6 before:border-transparent before:border-t-neutral-950">This is a tooltip</span>
+          </div>
+        </div>
+      </div>
+    </div>
 
     <!-- Attribute this challenge to yourself! -->
     <div class="credits" data-gfe-screenshot-exclude="true">
@@ -38,9 +132,9 @@
         >GreatFrontEnd Projects</a
       >. Built by
       <a
-        href="https://www.greatfrontend.com/projects/u/username"
+        href="https://www.greatfrontend.com/projects/u/codersjj"
         target="_blank"
-        >Your Name</a
+        >Shane</a
       >.
     </div>
     <script src="js/index.js"></script>
